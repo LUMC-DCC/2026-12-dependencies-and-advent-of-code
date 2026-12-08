@@ -1,0 +1,17 @@
+# Poetry: pyproject.toml (what you asked for) + poetry.lock (everything that got installed).
+# Needs Python 3.11: pandas 1.5.3 has no wheels for newer Python versions.
+#   poetry env use python3.11
+#   poetry install
+#   poetry run python simulate.py
+[project]
+name = "analysis-final-v4"
+version = "0.1.0"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "pandas (==1.5.3)",
+    "numpy (==1.26.4)",
+    "matplotlib (==3.7.5)"
+]
+
+[tool.poetry]
+package-mode = false   # a script, not a package: install the dependencies only

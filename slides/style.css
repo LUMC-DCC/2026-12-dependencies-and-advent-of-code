@@ -1,0 +1,173 @@
+/* ─────────────────────────────────────────────────────────────
+   Coding Café theme
+   Editorial look (serif headlines, warm paper, coloured section
+   slides), visually inspired by "Casual yet professional" by
+   Noah Levin (Figma Community, CC BY 4.0). Built on Slidev's
+   default theme; layouts live in ./layouts.
+   ───────────────────────────────────────────────────────────── */
+
+:root {
+  --cc-paper: #fbfaf6;
+  --cc-ink: #16202e;
+  --cc-muted: #5d6673;
+  --cc-rule: #e4e0d6;
+  --cc-blue: #003c7d;      /* LUMC blue */
+  --cc-green: #1f5c4a;
+  --cc-plum: #4b2a7b;
+  --cc-teal: #0f6e7a;
+  --cc-mint: #dff2e8;
+  --cc-sky: #dcf0f6;
+  --cc-code-bg: #f3f0e8;
+  --cc-accent: var(--cc-blue);
+  --cc-accent-soft: var(--cc-sky);
+  --slidev-code-font-size: 15px;
+  --slidev-code-line-height: 24px;
+}
+
+.slidev-layout {
+  background: var(--cc-paper);
+  color: var(--cc-ink);
+  padding: 1.6rem 3.5rem 3.5rem !important;
+  font-size: 1.1rem;
+}
+
+/* Headlines: serif, left-aligned, no ornaments */
+.slidev-layout h1 {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-weight: 400;
+  font-size: 2.55rem;
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+  color: var(--cc-ink);
+  margin: 0 0 1.1rem 0 !important;
+}
+.slidev-layout h1 code {
+  font-size: 0.85em;
+  background: none;
+  padding: 0;
+}
+.slidev-layout h2 {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-weight: 400;
+  font-size: 1.6rem;
+  margin: 0 0 0.5rem 0 !important;
+}
+
+.slidev-layout p,
+.slidev-layout li {
+  line-height: 1.55;
+}
+.slidev-layout strong { color: var(--cc-ink); font-weight: 600; }
+.slidev-layout a { color: var(--cc-blue); }
+
+/* Small label above a title (optional, used sparingly) */
+.kicker {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--cc-muted);
+  margin-bottom: 0.6rem;
+}
+
+/* Code: warm panel with a LUMC-blue edge */
+.slidev-layout .slidev-code {
+  background: var(--cc-code-bg) !important;
+  border-radius: 6px;
+  padding: 0.9rem 1.1rem !important;
+}
+.slidev-layout :not(pre) > code {
+  background: var(--cc-code-bg);
+  border-radius: 3px;
+  padding: 0.05em 0.35em;
+  font-size: 0.9em;
+}
+
+/* Smaller code for long listings: wrap the block in <div class="cc-code-sm"> */
+.cc-code-sm .slidev-code {
+  font-size: 13px !important;
+  line-height: 18.5px !important;
+}
+
+/* Two columns with a hairline between them */
+.cc-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+}
+.cc-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--cc-muted);
+  margin-bottom: 0.4rem;
+}
+
+/* Section accents: set with `class: green` (etc.) in a slide's frontmatter */
+.green { --cc-accent: var(--cc-green); --cc-accent-soft: var(--cc-mint); }
+.teal  { --cc-accent: var(--cc-teal);  --cc-accent-soft: #d9eff1; }
+.plum  { --cc-accent: var(--cc-plum);  --cc-accent-soft: #ebe3f5; }
+
+/* Points in columns, after the template: circled number, serif heading, small text.
+   <div class="cc-points" style="--n:3"> <div class="cc-point"> <span class="n">①</span> <h3>…</h3> <p>…</p> */
+.cc-points {
+  display: grid;
+  grid-template-columns: repeat(var(--n, 3), minmax(0, 1fr));
+  gap: 1.6rem 2.6rem;
+  margin-top: 1.8rem;
+}
+.cc-point .n {
+  display: block;
+  font-size: 1.35rem;
+  line-height: 1;
+  color: var(--cc-accent);
+  margin-bottom: 0.7rem;
+}
+.slidev-layout .cc-point h3 {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-weight: 400;
+  font-size: 1.5rem;
+  line-height: 1.15;
+  color: var(--cc-accent);
+  margin: 0 0 0.45rem 0;
+}
+.slidev-layout .cc-point p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--cc-muted);
+  margin: 0;
+}
+.slidev-layout .cc-point p.lead {
+  font-size: 1.1rem;
+  color: var(--cc-ink);
+}
+
+/* Solid tinted panel, no border */
+.cc-panel {
+  background: var(--cc-accent-soft);
+  border-radius: 8px;
+  padding: 1.3rem 1.5rem;
+}
+.slidev-layout .cc-panel h3 {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-weight: 400;
+  font-size: 1.45rem;
+  color: var(--cc-accent);
+  margin: 0 0 0.4rem 0;
+}
+
+/* Footnote under a hairline */
+.cc-foot {
+  border-top: 1px solid var(--cc-rule);
+  padding-top: 0.7rem;
+  margin-top: 2.2rem;
+  font-size: 0.8rem;
+  color: var(--cc-muted);
+}
+
+.slidev-layout table { font-size: 1rem; }
+.slidev-layout th { font-weight: 600; color: var(--cc-muted); }
+
+/* Credit line for adapted slides sits above the footer */
+.slidev-layout .cc-credit { color: var(--cc-muted); }
+
+.slidev-layout .mermaid { max-width: 100%; overflow: hidden; }

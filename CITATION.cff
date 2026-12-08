@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you reuse these materials, please cite them as below."
+title: "Coding Café: Pin your dependencies (and Advent of Code)"
+abstract: >-
+  Slides, demo code and an Advent of Code starter kit for the LUMC Coding Café
+  of 8 December 2026. The talk covers recording and pinning the dependencies of
+  research code in Python (venv + pip, uv, conda via Miniforge) and R (renv), so
+  that a colleague, or you a year from now, can install and run it. Built on the
+  CodeRefinery lesson "Reproducible research" (CC BY 4.0).
+type: software
+authors:
+  - family-names: Balaban
+    given-names: Özgün
+    affiliation: Leiden University Medical Center
+    orcid: "https://orcid.org/0000-0002-7270-2058"
+version: 1.0.0
+date-released: 2026-12-08
+license:
+  - CC-BY-4.0
+  - Apache-2.0
+repository-code: "https://github.com/LUMC-DCC/2026-12-dependencies-and-advent-of-code"
+keywords:
+  - research software
+  - dependencies
+  - reproducibility
+  - training
+  - FAIR4RS
+  - LUMC-DCC
+references:
+  - type: generic
+    title: "Reproducible research - Preparing code to be usable by you and others in the future"
+    authors:
+      - name: CodeRefinery
+    doi: 10.5281/zenodo.16410659
+    url: "https://coderefinery.github.io/reproducible-research/"
+    license: CC-BY-4.0

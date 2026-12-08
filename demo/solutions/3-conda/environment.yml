@@ -1,0 +1,13 @@
+# Install Miniforge (conda-forge), not Anaconda: https://conda-forge.org/download/
+#   conda env create -f environment.yml
+#   conda activate analysis-final-v4
+#   python simulate.py
+name: analysis-final-v4
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.11
+  - matplotlib=3.7.3   # conda-forge has no 3.7.5: versions differ between PyPI and conda-forge
+  - numpy=1.26.4
+  - pandas=1.5.3

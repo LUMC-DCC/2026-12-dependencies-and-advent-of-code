@@ -1,0 +1,33 @@
+node_modules
+.DS_Store
+dist
+*.local
+.vite-inspect
+.remote-assets
+components.d.ts
+
+# RStudio session state — machine-local, should never be shared
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user
+
+# IDE settings
+.idea/
+
+# Python environments: share the file that describes them, never the folder
+.venv/
+venv/
+__pycache__/
+
+# renv: commit renv.lock, .Rprofile, renv/activate.R, renv/settings.json; not the library
+renv/library/
+renv/staging/
+
+# Local practice runs, not part of the demo
+demo/R_3/
+demo/analysis_final_v4 copy*/
+
+# Advent of Code: don't publish puzzle inputs (the site asks this)
+advent/**/input*.txt

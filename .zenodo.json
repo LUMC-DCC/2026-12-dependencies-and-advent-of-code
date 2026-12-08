@@ -1,0 +1,40 @@
+{
+  "title": "Coding Café: Pin your dependencies (and Advent of Code)",
+  "upload_type": "presentation",
+  "description": "<p>Slides, demo code and an Advent of Code starter kit for the LUMC Coding Café of 8 December 2026. The talk covers recording and pinning the dependencies of research code in Python (venv + pip, uv, conda via Miniforge) and R (renv), so that a colleague, or you a year from now, can install and run it. Built on the CodeRefinery lesson \"Reproducible research\" (CC BY 4.0). The second half is a group session on Advent of Code.</p><p>Slides and text are licensed under CC BY 4.0; code (demo, starter kit, layouts, styles, workflow) under Apache-2.0. Third-party material keeps its own licence.</p>",
+  "creators": [
+    {
+      "name": "Balaban, Özgün",
+      "affiliation": "Leiden University Medical Center",
+      "orcid": "0000-0002-7270-2058"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "research software",
+    "dependencies",
+    "reproducibility",
+    "training",
+    "FAIR4RS",
+    "LUMC-DCC"
+  ],
+  "communities": [
+    {
+      "identifier": "lumc-dcc-software-stewardship"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.16410659",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/LUMC-DCC/2026-12-dependencies-and-advent-of-code",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "notes": "This publication is part of the project ‘LUMC-DCC: Expanding capacity for Research Software Training and Community building to improve the interoperability of research data’ with file number 500.030.2403 of the research programme ‘Versterken lokale en thematische DCC’s’ which is (partly) financed by the Dutch Research Council (NWO) under the grant https://doi.org/10.61686/KEASL30181."
+}

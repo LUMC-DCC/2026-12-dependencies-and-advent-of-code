@@ -1,0 +1,9 @@
+# Needs Python 3.11: pandas 1.5.3 has no wheels for newer Python versions.
+# A requirements.txt cannot pin the Python version itself; say it here and in the README.
+#   python3.11 -m venv .venv
+#   source .venv/bin/activate        (Windows: .venv\Scripts\activate)
+#   python -m pip install -r requirements.txt
+#   python simulate.py
+matplotlib==3.7.5
+numpy==1.26.4
+pandas==1.5.3
