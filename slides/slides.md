@@ -76,27 +76,6 @@ The monthly meetup for everyone at LUMC who writes code for research: a short ta
 -->
 
 ---
-layout: statement
-color: sky
----
-
-# Quick poll: who's here?
-
-<div class="flex items-center gap-14 mt-2">
-<div>
-<div style="font-size: 2rem; line-height: 1.2; color: var(--cc-muted)">menti.com</div>
-<div style="font-size: 3.6rem; line-height: 1.1; font-weight: 600; color: var(--cc-ink); letter-spacing: 0.02em">7718 8187</div>
-<p class="mt-4">Anonymous, a few quick questions.</p>
-</div>
-<img src="/img/menti-qr.png" alt="QR code for the Mentimeter poll, code 7718 8187" style="width: 14rem; height: 14rem; border-radius: 8px" />
-</div>
-
-<!--
-~3 min. TODO: this is the November Mentimeter code and QR. Make a December presentation or reuse this one,
-and update both. Questions: first Coding Café? language? how do you install packages today (just install / venv / conda / renv / don't know)?
--->
-
----
 layout: agenda
 ---
 
@@ -915,27 +894,6 @@ Paste the example from the puzzle into the template first. The puzzle gives the 
 
 <!--
 Templates have parse, part1, part2. Example first, then the real input.
--->
-
----
-layout: statement
-color: sky
----
-
-# Quick poll: how did it go?
-
-<div class="flex items-center gap-14 mt-2">
-<div>
-<div style="font-size: 2rem; line-height: 1.2; color: var(--cc-muted)">menti.com</div>
-<div style="font-size: 3.6rem; line-height: 1.1; font-weight: 600; color: var(--cc-ink); letter-spacing: 0.02em">7718 8187</div>
-<p class="mt-4">A few questions, then we're done.</p>
-</div>
-<img src="/img/menti-qr.png" alt="QR code for the Mentimeter poll, code 7718 8187" style="width: 14rem; height: 14rem; border-radius: 8px" />
-</div>
-
-<!--
-~3 min. Confidence pinning dependencies now (1–5), which tool will you try, topics for next year. Export results for the NWO report.
-TODO: same Mentimeter code as the opening poll; update both.
 -->
 
 ---

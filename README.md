@@ -20,14 +20,14 @@ The Coding Café is part of the LUMC-DCC project on research software training, 
 
 | Min | Section |
 | --- | --- |
-| 0–5 | Welcome, poll |
+| 0–5 | Welcome |
 | 5–15 | Hook: `analysis_final_v4` breaks; what is a dependency |
 | 15–22 | Time capsule exercise |
 | 22–40 | Pin it: pip, uv, Poetry, conda, renv; or update the code; the same in PyCharm |
 | 40–45 | An AI writes `requirements.txt`, we check it |
 | 45–50 | What a dependency file doesn't capture; break |
 | 50–85 | Advent of Code in pairs |
-| 85–90 | Poll, close |
+| 85–90 | Close |
 
 ## Credits
 

@@ -2,7 +2,7 @@
 
 | Min | Step | Do |
 | --- | --- | --- |
-| 0–5 | Welcome | "New here?" slide, poll 1. |
+| 0–5 | Welcome | "New here?" slide. |
 | 5–10 | Hook | Fresh environment, `python simulate.py` → `AttributeError: 'DataFrame' object has no attribute 'append'`. Ask: what changed? Not the code. |
 | 10–15 | What is a dependency | Libraries, the language version, system tools. "Can you answer *what does this need?* with a file?" |
 | 15–22 | Time capsule | Five students hand in their dependency file. Rank them in pairs (3 min), then reveal. |
@@ -11,7 +11,7 @@
 | 45–47 | What a dependency file doesn't capture | OS, system libraries, the R version → containers, a later café. |
 | 47–50 | Break | Get to adventofcode.com/2026 and log in. |
 | 50–85 | Advent of Code | See `advent/README.md`. |
-| 85–90 | Close | Poll 2, next sessions. |
+| 85–90 | Close | Next sessions. |
 
 ## Commands for the live fix
 
@@ -87,4 +87,3 @@ Dry-run result: TODO. Write what the AI actually got wrong on the "Checked live"
 - [ ] Ask LUMC IT whether LUMC may use Anaconda's `defaults` channel (only needed for the Miniforge slide)
 - [ ] Sign up yourself on the national Coding CAFE leaderboard form, so you can help people enter the code
 - [ ] Check which days are unlocked on 8 Dec (puzzles unlock 06:00 Amsterdam time)
-- [ ] Mentimeter: new code, or reuse the November one
